@@ -1,4 +1,4 @@
-Project Name Smart Employee Management System AI Powered Platform
+Project Name Smart Employee Management System AI Powered Platform (Workvian)
 
 Introduction
 We propose the development of a next generation Smart Employee Management System designed to unify workforce operations, automate business processes, and deliver intelligent insights using advanced artificial intelligence technologies.
